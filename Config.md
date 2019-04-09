@@ -23,6 +23,8 @@ query-prefix="+minecraft 1.12"
 results-count=6
 ```
 
+*Get your API key at https://console.developers.google.com*. Create a new project and API key, activate the YouTube API for that key.
+
 ### `texts.conf`
 
 Set the displayed messages to the user in here. You can also set a limit of how many characters of the video titles are shown.
