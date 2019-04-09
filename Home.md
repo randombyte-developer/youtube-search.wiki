@@ -1,7 +1,7 @@
 # YoutubeSearch
 
-Search for YouTube videos with a simple `/search <query>` command.
+Search for YouTube videos with a simple `/search <query>` command. You can catch some commonly searched questions and automatically provide a help text to the user.
 
-### [Download](https://github.com/randombyte-developer/taxation/releases)
+### [Download](https://github.com/randombyte-developer/youtube-search/releases)
 
 ### [Get help on Discord](https://discord.gg/ZHZ9Z8T)
