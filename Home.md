@@ -6,7 +6,6 @@ Search for YouTube videos with a simple `/search <query>` command. You can catch
 
 ### [Download](https://github.com/randombyte-developer/youtube-search/releases)
 
-You have to set up your YouTube API key before using the plugin: 
-### [Config](https://github.com/randombyte-developer/youtube-search/wiki/Config)
+You have to set up your YouTube API key before using the plugin: [Config](https://github.com/randombyte-developer/youtube-search/wiki/Config)
 
 ### [Get help on Discord](https://discord.gg/ZHZ9Z8T)
